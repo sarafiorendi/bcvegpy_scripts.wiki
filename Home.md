@@ -19,6 +19,7 @@
 `/eos/cms/store/group/phys_bphys/fiorendi/13TeV/BcLHE/50MLHE_for2016`
 
 * 2M events for Mu channel
+`/eos/cms/store/group/phys_bphys/fiorendi/13TeV/BcLHE/2MLHE_MuChannel_for2016`
 
 
 --------------------------------------------
